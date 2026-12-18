@@ -1,0 +1,35 @@
+---
+title: "Styled & Wired"
+subtitle: "Design, devices, and wearable technology"
+page-layout: full
+listing:
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [date, title, categories]
+---
+
+::: {.hero-banner}
+# Styled & Wired
+### Design, devices, and wearable technology
+:::
+
+::: {.callout-note}
+## About this archive
+This site mirrors the Substack publication [Styled & Wired](https://stylednwired.substack.com) and publishes each post in Quarto format, preserving the original essay and adding expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+## About
+
+Styled & Wired covers devices, UI/UX, wearable tech, smart fabrics, and how design in gadgets, clothing, and software shapes personal style and identity.
+
+## What you will find
+
+- Devices
+- UI/UX
+- Wearable tech
+- Smart fabrics
+- Style & identity

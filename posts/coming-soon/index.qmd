@@ -1,0 +1,38 @@
+---
+title: "Coming soon"
+subtitle: "Design, devices, and wearable technology"
+description: "Styled & Wired covers devices, UI/UX, wearable tech, smart fabrics, and how design in gadgets, clothing, and software shapes personal style and identity."
+author: "Igor Kan"
+date: "2025-08-07"
+categories: ["Styled & Wired"]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+::: {.callout-note}
+## Coming soon
+
+**Styled & Wired** is preparing its first issues. This page will be updated as posts are published on the [Substack publication](https://stylednwired.substack.com).
+:::
+
+## About Styled & Wired
+
+Styled & Wired covers devices, UI/UX, wearable tech, smart fabrics, and how design in gadgets, clothing, and software shapes personal style and identity.
+
+## Planned themes
+
+- Devices
+- UI/UX
+- Wearable tech
+- Smart fabrics
+- Style & identity
+
+## Original post
+
+The original Substack placeholder reads: *"Coming soon"*.
+
+## Revision history
+
+- v1.0.0 - 2025-08-07
